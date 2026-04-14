@@ -1,0 +1,27 @@
+LLM Operations and Monitoring Guide
+
+Large Language Model (LLM) operations involves deploying, monitoring, and maintaining AI language models in production environments. This discipline combines elements of MLOps, DevOps, and traditional software engineering.
+
+Key Metrics to Monitor:
+1. Latency: Time to first token (TTFT) and total response time. P95 and P99 latencies are most critical for SLA management. Typical acceptable P95 latency for LLM APIs is under 3000ms for interactive applications.
+
+2. Token Usage: Input and output token counts directly affect cost. Monitoring tokens per minute helps prevent cost overruns and rate limit violations.
+
+3. Error Rates: Track HTTP 4xx and 5xx errors separately. Provider errors (5xx) often indicate model overload or outages. Client errors (4xx) may indicate prompt issues.
+
+4. Throughput: Requests per second (RPS) helps capacity planning and identifying traffic spikes.
+
+Common LLM Failure Modes:
+- Rate limiting: Providers impose tokens-per-minute and requests-per-minute limits. Implement exponential backoff and retry logic.
+- Context window exceeded: Prompts exceeding the model's context window cause failures. Implement chunking or summarisation strategies.
+- Hallucination: Models generating factually incorrect information. Mitigate with RAG and grounding.
+- Latency spikes: Network issues, model load, or large responses can cause latency spikes. Implement timeouts and circuit breakers.
+
+Retrieval Augmented Generation (RAG):
+RAG combines retrieval systems with generative models to improve accuracy and reduce hallucination. Key components include a document store, embedding model, vector database, and retrieval mechanism. Common vector databases include ChromaDB, Milvus, Pinecone, and Weaviate.
+
+Incident Management:
+A well-defined incident management process is critical for LLM services. Incidents should be classified by severity (P1-P4), with clear escalation paths and response SLAs. Postmortems should be conducted for all P1 and P2 incidents to identify root causes and preventive measures.
+
+Observability Stack:
+Modern LLM observability combines traditional APM tools (Datadog, New Relic) with LLM-specific tools (Langsmith, Langfuse, Arize). Key signals include traces (request-level detail), metrics (aggregate statistics), and logs (structured event records).

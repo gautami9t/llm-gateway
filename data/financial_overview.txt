@@ -1,0 +1,24 @@
+Hedge Fund Industry Overview
+
+A hedge fund is a pooled investment fund that employs various strategies to earn active returns for its investors. Unlike mutual funds, hedge funds are typically open to accredited investors and use a wider range of investment strategies including leverage, short-selling, and derivatives.
+
+Hedge funds are typically structured as limited partnerships or limited liability companies. The fund manager acts as the general partner, while investors are limited partners. Managers are compensated through a management fee (typically 2% of assets under management) and a performance fee (typically 20% of profits), known as the "2 and 20" model.
+
+Common Hedge Fund Strategies:
+- Long/Short Equity: Taking long positions in undervalued stocks and short positions in overvalued stocks.
+- Global Macro: Making bets on macroeconomic trends across currencies, commodities, and interest rates.
+- Arbitrage: Exploiting price inefficiencies between related securities.
+- Event-Driven: Investing around corporate events such as mergers, acquisitions, or bankruptcies.
+- Quantitative: Using algorithmic models to identify trading opportunities.
+
+Risk Management in Hedge Funds:
+Risk management is critical in hedge fund operations. Key metrics include Value at Risk (VaR), which estimates potential losses over a given period, and Sharpe Ratio, which measures risk-adjusted returns. Drawdown analysis tracks peak-to-trough declines in portfolio value.
+
+Regulatory Environment:
+In the United States, hedge funds are regulated under the Investment Advisers Act of 1940 and the Dodd-Frank Wall Street Reform Act. Funds managing over $150 million must register with the SEC. In Europe, hedge funds fall under the Alternative Investment Fund Managers Directive (AIFMD).
+
+Notable Hedge Funds:
+Millennium Management, founded by Israel Englander in 1989, is one of the largest hedge funds in the world with over $60 billion in assets under management. The firm employs a multi-strategy approach and is known for its quantitative trading techniques. Bridgewater Associates, founded by Ray Dalio, manages the world's largest hedge fund and is known for its "All Weather" portfolio strategy.
+
+Performance Measurement:
+Hedge fund performance is typically benchmarked against the HFRI Fund Weighted Composite Index. Key performance metrics include annualised returns, volatility, maximum drawdown, and correlation to traditional asset classes like equities and bonds.
